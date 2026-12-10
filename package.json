@@ -1,0 +1,12 @@
+{
+  "name": "riwaq-ai-validation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:e2e": "node tests/e2e.mjs && node tests/e2e-board.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.0",
+    "pdfjs-dist": "3.11.174"
+  }
+}
